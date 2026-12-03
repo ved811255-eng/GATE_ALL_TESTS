@@ -1,0 +1,112 @@
+[
+ {
+  "q": 1,
+  "type": "MCQ",
+  "marks": 1,
+  "answer": "D",
+  "source": "pixels",
+  "ocr_text": "Solution | Solution |  (d) |  (d)",
+  "auto": "D",
+  "auto_type": "MCQ",
+  "ver": 4
+ },
+ {
+  "q": 2,
+  "type": "MCQ",
+  "marks": 1,
+  "answer": "B",
+  "source": "pixels",
+  "ocr_text": "Solution | Solution |  (b) |  (b)",
+  "auto": "B",
+  "auto_type": "MCQ",
+  "ver": 4
+ },
+ {
+  "q": 3,
+  "type": "MCQ",
+  "marks": 1,
+  "answer": "B",
+  "source": "pixels",
+  "ocr_text": "Solution | Solution |  (b) |  (b)",
+  "auto": "B",
+  "auto_type": "MCQ",
+  "ver": 4
+ },
+ {
+  "q": 4,
+  "type": "MCQ",
+  "marks": 1,
+  "answer": "A",
+  "source": "pixels",
+  "ocr_text": "Solution | Solution |  Expete ie, . = fo+ta+f. |  Expete ie, - to+ta+fe",
+  "auto": "A",
+  "auto_type": "MCQ",
+  "ver": 4
+ },
+ {
+  "q": 5,
+  "type": "MCQ",
+  "marks": 1,
+  "answer": "C",
+  "source": "pixels",
+  "ocr_text": "Solution | Solution | (c) | (c)",
+  "auto": "C",
+  "auto_type": "MCQ",
+  "ver": 4
+ },
+ {
+  "q": 6,
+  "type": "MSQ",
+  "marks": 1,
+  "answer": "ABC",
+  "source": "pixels",
+  "ocr_text": "YOURANSWER-MAORETANGWER | YOURANSWER-NAORETANWER | STATUS-SKIPPED | STATUS-SKIPPED",
+  "auto": "ABC",
+  "auto_type": "MSQ",
+  "ver": 4
+ },
+ {
+  "q": 7,
+  "type": "MCQ",
+  "marks": 1,
+  "answer": "D",
+  "source": "pixels",
+  "ocr_text": "Solution | Solution | edingrwatergainisapartiularfomfsegregationnwhic | edingrwatergainisapartiularfomfsegregatonwhic | some of the water from the concrete comes out to the surface of the | some of the water from the concrete comes out to the surface of the",
+  "auto": "D",
+  "auto_type": "MCQ",
+  "ver": 4
+ },
+ {
+  "q": 8,
+  "type": "MCQ",
+  "marks": 1,
+  "answer": "D",
+  "source": "pixels",
+  "ocr_text": "Solution | Solution | (d) | (d)",
+  "auto": "D",
+  "auto_type": "MCQ",
+  "ver": 4
+ },
+ {
+  "q": 9,
+  "type": "MCQ",
+  "marks": 1,
+  "answer": "C",
+  "source": "pixels",
+  "ocr_text": "Solution | Solution | (c) 12 17 C,5 E,8 12 27 D,5 F, 10 | (c) 12 17 c, 5 E,8 12 27 D, 5 F, 10 | 1217 | 1217",
+  "auto": "C",
+  "auto_type": "MCQ",
+  "ver": 4
+ },
+ {
+  "q": 10,
+  "type": "MCQ",
+  "marks": 1,
+  "answer": "D",
+  "source": "pixels",
+  "ocr_text": "Solution | Solution |  (d) |  (d)",
+  "auto": "D",
+  "auto_type": "MCQ",
+  "ver": 4
+ }
+]

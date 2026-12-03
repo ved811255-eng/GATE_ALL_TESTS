@@ -1,0 +1,38 @@
+[
+ {
+  "q": 1,
+  "type": "NAT",
+  "marks": 1,
+  "answer": "234.0-236.0",
+  "source": "ocr",
+  "ocr_text": "row",
+  "auto": "234.0-236.0",
+  "auto_type": "NAT",
+  "ver": 3,
+  "checked": 4
+ },
+ {
+  "q": 2,
+  "type": "MCQ",
+  "marks": 1,
+  "answer": "C",
+  "source": "pixels",
+  "ocr_text": "Solution: | Solution: |  (c) |  (c)",
+  "auto": "C",
+  "auto_type": "MCQ",
+  "ver": 3,
+  "checked": 4
+ },
+ {
+  "q": 3,
+  "type": "MCQ",
+  "marks": 1,
+  "answer": "D",
+  "source": "pixels",
+  "ocr_text": "Solution: | Solution: |  (d) |  (d)",
+  "auto": "D",
+  "auto_type": "MCQ",
+  "ver": 3,
+  "checked": 4
+ }
+]

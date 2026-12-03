@@ -1,0 +1,299 @@
+[
+ {
+  "q": 1,
+  "type": "MCQ",
+  "marks": 1,
+  "answer": "B",
+  "source": "ocr",
+  "file": "T-32_G-26_Q.01.jpg",
+  "ocr_text": "(b) | (b)"
+ },
+ {
+  "q": 2,
+  "type": "MCQ",
+  "marks": 1,
+  "answer": "D",
+  "source": "ocr",
+  "file": "T-32_G-26_Q.02.jpg",
+  "ocr_text": "(d) | (d)"
+ },
+ {
+  "q": 3,
+  "type": "NAT",
+  "marks": 1,
+  "answer": "3.0",
+  "source": "ocr",
+  "file": "T-32_G-26_Q.03.jpg",
+  "ocr_text": "3 (3 - 3) | 3 (3 - 3)"
+ },
+ {
+  "q": 4,
+  "type": "NAT",
+  "marks": 1,
+  "answer": "44.0-45.0",
+  "source": "ocr",
+  "file": "T-32_G-26_Q.04.jpg",
+  "ocr_text": "44.44 (44 - 45) | 44.44 (44 - 45)"
+ },
+ {
+  "q": 5,
+  "type": "MCQ",
+  "marks": 1,
+  "answer": "B",
+  "source": "ocr",
+  "file": "T-32_G-26_Q.05.jpg",
+  "ocr_text": "(b) | (b)"
+ },
+ {
+  "q": 6,
+  "type": "NAT",
+  "marks": 1,
+  "answer": "0.5",
+  "source": "ocr",
+  "file": "T-32_G-26_Q.06.jpg",
+  "ocr_text": "0.5 (0.5 - 0.5) | 0.5 (0.5 - 0.5)"
+ },
+ {
+  "q": 7,
+  "type": "MSQ",
+  "marks": 1,
+  "answer": "BCD",
+  "source": "ocr",
+  "file": "T-32_G-26_Q.07.jpg",
+  "ocr_text": "(b, c, d) | (b, c, d)"
+ },
+ {
+  "q": 8,
+  "type": "MSQ",
+  "marks": 1,
+  "answer": "AC",
+  "source": "ocr",
+  "file": "T-32_G-26_Q.08.jpg",
+  "ocr_text": "(a, c) | (a, c)"
+ },
+ {
+  "q": 9,
+  "type": "MCQ",
+  "marks": 1,
+  "answer": "C",
+  "source": "ocr",
+  "file": "T-32_G-26_Q.09.jpg",
+  "ocr_text": "(c) | (c)"
+ },
+ {
+  "q": 10,
+  "type": "MCQ",
+  "marks": 1,
+  "answer": "A",
+  "source": "ocr",
+  "file": "T-32_G-26_Q.10.jpg",
+  "ocr_text": "(a) | (a)"
+ },
+ {
+  "q": 11,
+  "type": "MCQ",
+  "marks": 1,
+  "answer": "D",
+  "source": "ocr",
+  "file": "T-32_G-26_Q.11.jpg",
+  "ocr_text": "(d) | (d)"
+ },
+ {
+  "q": 12,
+  "type": "NAT",
+  "marks": 1,
+  "answer": "7.2-7.36",
+  "source": "ocr",
+  "file": "T-32_G-26_Q.12.jpg",
+  "ocr_text": "7.28 (7.20 -7.36) | 7.28 (7.20 -7.36)"
+ },
+ {
+  "q": 13,
+  "type": "NAT",
+  "marks": 1,
+  "answer": "648.0",
+  "source": "ocr",
+  "file": "T-32_G-26_Q.13.jpg",
+  "ocr_text": "648 (（647.5-648.5) | 648 (（647.5-648.5)"
+ },
+ {
+  "q": 14,
+  "type": "MCQ",
+  "marks": 1,
+  "answer": "D",
+  "source": "ocr",
+  "file": "T-32_G-26_Q.14.jpg",
+  "ocr_text": "(d) | (d)"
+ },
+ {
+  "q": 15,
+  "type": "MCQ",
+  "marks": 1,
+  "answer": "D",
+  "source": "ocr",
+  "file": "T-32_G-26_Q.15.jpg",
+  "ocr_text": "(d) | (d)"
+ },
+ {
+  "q": 16,
+  "type": "MSQ",
+  "marks": 1,
+  "answer": "ACD",
+  "source": "pixels",
+  "file": "T-32_G-26_Q.16.jpg",
+  "ocr_text": "(a), (c) and (d) | (a), (c) and (d)"
+ },
+ {
+  "q": 17,
+  "type": "NAT",
+  "marks": 2,
+  "answer": "11.5-12.5",
+  "source": "ocr",
+  "file": "T-32_G-26_Q.17.jpg",
+  "ocr_text": "12 (11.5 -12.5) | 12 (11.5-12.5)"
+ },
+ {
+  "q": 18,
+  "type": "MCQ",
+  "marks": 2,
+  "answer": "A",
+  "source": "ocr",
+  "file": "T-32_G-26_Q.18.jpg",
+  "ocr_text": "(a) | (a)"
+ },
+ {
+  "q": 19,
+  "type": "MCQ",
+  "marks": 2,
+  "answer": "B",
+  "source": "ocr",
+  "file": "T-32_G-26_Q.19.jpg",
+  "ocr_text": "(b) | (b)"
+ },
+ {
+  "q": 20,
+  "type": "MCQ",
+  "marks": 2,
+  "answer": "B",
+  "source": "ocr",
+  "file": "T-32_G-26_Q.20.jpg",
+  "ocr_text": "(b) | (b)"
+ },
+ {
+  "q": 21,
+  "type": "NAT",
+  "marks": 2,
+  "answer": "31.2-31.3",
+  "source": "ocr",
+  "file": "T-32_G-26_Q.21.jpg",
+  "ocr_text": "31.25(31.20 -31.30) | 31.25(31.20-31.30)"
+ },
+ {
+  "q": 22,
+  "type": "MCQ",
+  "marks": 2,
+  "answer": "C",
+  "source": "ocr",
+  "file": "T-32_G-26_Q.22.jpg",
+  "ocr_text": "(c) | (c)"
+ },
+ {
+  "q": 23,
+  "type": "MCQ",
+  "marks": 2,
+  "answer": "D",
+  "source": "ocr",
+  "file": "T-32_G-26_Q.23.jpg",
+  "ocr_text": "(d) | (d)"
+ },
+ {
+  "q": 24,
+  "type": "MCQ",
+  "marks": 2,
+  "answer": "A",
+  "source": "ocr",
+  "file": "T-32_G-26_Q.24.jpg",
+  "ocr_text": "(a) | (a)"
+ },
+ {
+  "q": 25,
+  "type": "MCQ",
+  "marks": 2,
+  "answer": "D",
+  "source": "ocr",
+  "file": "T-32_G-26_Q.25.jpg",
+  "ocr_text": "(d) | (d)"
+ },
+ {
+  "q": 26,
+  "type": "MCQ",
+  "marks": 2,
+  "answer": "C",
+  "source": "ocr",
+  "file": "T-32_G-26_Q.26.jpg",
+  "ocr_text": "(c) | (c)"
+ },
+ {
+  "q": 27,
+  "type": "NAT",
+  "marks": 2,
+  "answer": "0.0",
+  "source": "ocr",
+  "file": "T-32_G-26_Q.27.jpg",
+  "ocr_text": "0 (0 - 0) | 0 (0 - 0)"
+ },
+ {
+  "q": 28,
+  "type": "NAT",
+  "marks": 2,
+  "answer": "25.0",
+  "source": "ocr",
+  "file": "T-32_G-26_Q.28.jpg",
+  "ocr_text": "25 (25 -25) | 25 (25 -25)"
+ },
+ {
+  "q": 29,
+  "type": "MCQ",
+  "marks": 2,
+  "answer": "D",
+  "source": "ocr",
+  "file": "T-32_G-26_Q.29.jpg",
+  "ocr_text": "(d) | (d)"
+ },
+ {
+  "q": 30,
+  "type": "MCQ",
+  "marks": 2,
+  "answer": "B",
+  "source": "ocr",
+  "file": "T-32_G-26_Q.30.jpg",
+  "ocr_text": "(b) | (b)"
+ },
+ {
+  "q": 31,
+  "type": "MSQ",
+  "marks": 2,
+  "answer": "AC",
+  "source": "ocr",
+  "file": "T-32_G-26_Q.31.jpg",
+  "ocr_text": "(a, c) | (a, c)"
+ },
+ {
+  "q": 32,
+  "type": "NAT",
+  "marks": 2,
+  "answer": "47.0-49.0",
+  "source": "ocr",
+  "file": "T-32_G-26_Q.32.jpg",
+  "ocr_text": "48 (47 - 49) | 48 (47 - 49)"
+ },
+ {
+  "q": 33,
+  "type": "NAT",
+  "marks": 2,
+  "answer": "-12.0--11.0",
+  "source": "ocr",
+  "file": "T-32_G-26_Q.33.jpg",
+  "ocr_text": "-11.25(-12--11) | -11.25(-12--11)"
+ }
+]

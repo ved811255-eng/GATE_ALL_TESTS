@@ -1,0 +1,122 @@
+[
+ {
+  "q": 1,
+  "type": "MCQ",
+  "marks": 1,
+  "answer": "A",
+  "source": "pixels",
+  "ocr_text": "Solution: | Solution: |  (a) |  (a)",
+  "auto": "A",
+  "auto_type": "MCQ",
+  "ver": 3,
+  "checked": 4
+ },
+ {
+  "q": 2,
+  "type": "MCQ",
+  "marks": 1,
+  "answer": "C",
+  "source": "pixels",
+  "ocr_text": "Solution: | Solution: |  (c) |  (c)",
+  "auto": "C",
+  "auto_type": "MCQ",
+  "ver": 3,
+  "checked": 4
+ },
+ {
+  "q": 3,
+  "type": "MCQ",
+  "marks": 1,
+  "answer": "D",
+  "source": "pixels",
+  "ocr_text": "Solution: | Solution: | 1.1 (1.0 - 1.2) | 1.1 (1.0 - 1.2)",
+  "auto": "D",
+  "auto_type": "MCQ",
+  "ver": 3,
+  "checked": 4
+ },
+ {
+  "q": 4,
+  "type": "MSQ",
+  "marks": 1,
+  "answer": "BC",
+  "source": "pixels",
+  "ocr_text": "STATUS-SKIPPED | STATUS-SKIPPED",
+  "auto": "BC",
+  "auto_type": "MSQ",
+  "ver": 3,
+  "checked": 4
+ },
+ {
+  "q": 5,
+  "type": "MCQ",
+  "marks": 1,
+  "answer": "C",
+  "source": "pixels",
+  "ocr_text": "Solution: | Solution: |  (c) |  (c)",
+  "auto": "C",
+  "auto_type": "MCQ",
+  "ver": 3,
+  "checked": 4
+ },
+ {
+  "q": 6,
+  "type": "MCQ",
+  "marks": 1,
+  "answer": "D",
+  "source": "pixels",
+  "ocr_text": "Solution: | Solution: |  (d) |  (d)",
+  "auto": "D",
+  "auto_type": "MCQ",
+  "ver": 3,
+  "checked": 4
+ },
+ {
+  "q": 7,
+  "type": "NAT",
+  "marks": 1,
+  "answer": "47.82-49.7",
+  "source": "ocr",
+  "ocr_text": "row",
+  "auto": "47.82-49.7",
+  "auto_type": "NAT",
+  "ver": 3,
+  "checked": 4
+ },
+ {
+  "q": 8,
+  "type": "MSQ",
+  "marks": 1,
+  "answer": "ABCD",
+  "source": "pixels",
+  "ocr_text": "STATUS-SKIPPED | STATUS-SKIPPED",
+  "auto": "ABCD",
+  "auto_type": "MSQ",
+  "ver": 3,
+  "checked": 4
+ },
+ {
+  "q": 9,
+  "type": "MCQ",
+  "marks": 1,
+  "answer": "A",
+  "source": "pixels",
+  "ocr_text": "Solution: | Solution: |  (a) |  (a)",
+  "auto": "A",
+  "auto_type": "MCQ",
+  "ver": 3,
+  "checked": 4
+ },
+ {
+  "q": 10,
+  "type": "NAT",
+  "marks": 1,
+  "answer": "90.0-100.0",
+  "source": "ocr",
+  "ocr_text": "row",
+  "auto": "90.0-100.0",
+  "auto_type": "NAT",
+  "ver": 3,
+  "checked": 4
+ }
+]

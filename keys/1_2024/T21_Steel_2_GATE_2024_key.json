@@ -1,0 +1,189 @@
+[
+ {
+  "q": 1,
+  "type": "MCQ",
+  "marks": 1,
+  "answer": "A",
+  "source": "pixels",
+  "ocr_text": "Solution: | Solution： |  (a) |  (a)",
+  "auto": "A",
+  "auto_type": "MCQ",
+  "ver": 4
+ },
+ {
+  "q": 2,
+  "type": "MCQ",
+  "marks": 1,
+  "answer": "B",
+  "source": "pixels",
+  "ocr_text": "Solution： | Solution： |  (b) |  (b)",
+  "auto": "B",
+  "auto_type": "MCQ",
+  "ver": 4
+ },
+ {
+  "q": 3,
+  "type": "MCQ",
+  "marks": 1,
+  "answer": "C",
+  "source": "pixels",
+  "ocr_text": " solutlon : | Solutlon ： |  (c) |  (c)",
+  "auto": "C",
+  "auto_type": "MCQ",
+  "ver": 4
+ },
+ {
+  "q": 4,
+  "type": "MCQ",
+  "marks": 1,
+  "answer": "B",
+  "source": "pixels",
+  "ocr_text": "Solution： | Solution： |  (b) |  (b)",
+  "auto": "B",
+  "auto_type": "MCQ",
+  "ver": 4
+ },
+ {
+  "q": 5,
+  "type": "MCQ",
+  "marks": 1,
+  "answer": "B",
+  "source": "pixels",
+  "ocr_text": " solutlon : | Solutlon ： |  (b) |  (b)",
+  "auto": "B",
+  "auto_type": "MCQ",
+  "ver": 4
+ },
+ {
+  "q": 6,
+  "type": "MSQ",
+  "marks": 1,
+  "answer": "AD",
+  "source": "pixels",
+  "ocr_text": "STATUS-SKPED | STATUS-SKPED | Solution: | Solution:",
+  "auto": "AD",
+  "auto_type": "MSQ",
+  "ver": 4
+ },
+ {
+  "q": 7,
+  "type": "NAT",
+  "marks": 1,
+  "answer": "0.054-0.056",
+  "source": "ocr",
+  "ocr_text": "row",
+  "auto": "0.054-0.056",
+  "auto_type": "NAT",
+  "ver": 4
+ },
+ {
+  "q": 8,
+  "type": "MCQ",
+  "marks": 1,
+  "answer": "B",
+  "source": "pixels",
+  "ocr_text": "Solution： | Solution： |  (b) |  (b)",
+  "auto": "B",
+  "auto_type": "MCQ",
+  "ver": 4
+ },
+ {
+  "q": 9,
+  "type": "MCQ",
+  "marks": 1,
+  "answer": "C",
+  "source": "pixels",
+  "ocr_text": "Solution： | Solution： | (c) Typeof load Additional Load (a) Vertical forces transferredl to the rails. ()For electricoverhead cranes. 25%ofmaxinnumstaticwheelload. (ii)Forhand operated cranes. 10%ofmaximumstaticwheelload. (b)Horizontalforcestrasferredtotherails. (i) For electric overhead cranes. 10% of the weight of the crab and weight liftedonthecrane. (ii)Forhand operatedcranes. 5%oftheweightofthecrabandweightlifted onthecrane. (c) Horizontal forces along the rails. 5%ofthestaticwheelload | (c) Typeof load AdditionalLoad (a) Vertical forces transferred to the rails. (i) For electric overhead cranes. 25%ofmaximumstatic wheel load. (i) For hand operated cranes. 10% of maximum static wheel load. (b) Horizontal forces trasferredto the rails. ()For electric overhead cranes. 10% of the weight of the crab and weight liftedonthecrane. (ii) For hand operated cranes. 5%oftheweightof thecrab and weight lifted onthecrane. (c) Horizontal forces along the rails. 5%ofthestaticwheelloadl",
+  "auto": "C",
+  "auto_type": "MCQ",
+  "ver": 4
+ },
+ {
+  "q": 10,
+  "type": "MCQ",
+  "marks": 2,
+  "answer": "B",
+  "source": "pixels",
+  "ocr_text": "solution： | solution： |  (b) |  (b)",
+  "auto": "B",
+  "auto_type": "MCQ",
+  "ver": 4
+ },
+ {
+  "q": 11,
+  "type": "NAT",
+  "marks": 2,
+  "answer": "642.5-643.5",
+  "source": "ocr",
+  "ocr_text": "row",
+  "auto": "642.5-643.5",
+  "auto_type": "NAT",
+  "ver": 4
+ },
+ {
+  "q": 12,
+  "type": "NAT",
+  "marks": 2,
+  "answer": "10.0",
+  "source": "ocr",
+  "ocr_text": "row",
+  "auto": "10.0",
+  "auto_type": "NAT",
+  "ver": 4
+ },
+ {
+  "q": 13,
+  "type": "NAT",
+  "marks": 2,
+  "answer": "99.3-99.55",
+  "source": "ocr",
+  "ocr_text": "row",
+  "auto": "99.3-99.55",
+  "auto_type": "NAT",
+  "ver": 4
+ },
+ {
+  "q": 14,
+  "type": "NAT",
+  "marks": 2,
+  "answer": "4213.5-4215.0",
+  "source": "ocr",
+  "ocr_text": "row",
+  "auto": "4213.5-4215.0",
+  "auto_type": "NAT",
+  "ver": 4
+ },
+ {
+  "q": 15,
+  "type": "MSQ",
+  "marks": 2,
+  "answer": "ABC",
+  "source": "pixels",
+  "ocr_text": "STATUS-SKPED | STATUS-SKPED | Solution | Solution",
+  "auto": "ABC",
+  "auto_type": "MSQ",
+  "ver": 4
+ },
+ {
+  "q": 16,
+  "type": "MCQ",
+  "marks": 2,
+  "answer": "C",
+  "source": "pixels",
+  "ocr_text": "solution： | solution： |  (c) |  (c)",
+  "auto": "C",
+  "auto_type": "MCQ",
+  "ver": 4
+ },
+ {
+  "q": 17,
+  "type": "NAT",
+  "marks": 2,
+  "answer": "249.0-253.0",
+  "source": "ocr",
+  "ocr_text": "row",
+  "auto": "249.0-253.0",
+  "auto_type": "NAT",
+  "ver": 4
+ }
+]

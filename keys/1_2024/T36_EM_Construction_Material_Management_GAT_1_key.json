@@ -1,0 +1,122 @@
+[
+ {
+  "q": 1,
+  "type": "MCQ",
+  "marks": 1,
+  "answer": "D",
+  "source": "pixels",
+  "ocr_text": "Solution： | Solution： |  (d) |  (d)",
+  "auto": "D",
+  "auto_type": "MCQ",
+  "ver": 3,
+  "checked": 4
+ },
+ {
+  "q": 2,
+  "type": "MSQ",
+  "marks": 1,
+  "answer": "AD",
+  "source": "pixels",
+  "ocr_text": "STATUS-SKIPPED | STATUS-SKIPPED",
+  "auto": "AD",
+  "auto_type": "MSQ",
+  "ver": 3,
+  "checked": 4
+ },
+ {
+  "q": 3,
+  "type": "NAT",
+  "marks": 1,
+  "answer": "0.66-0.68",
+  "source": "ocr",
+  "ocr_text": "row",
+  "auto": "0.66-0.68",
+  "auto_type": "NAT",
+  "ver": 3,
+  "checked": 4
+ },
+ {
+  "q": 4,
+  "type": "MCQ",
+  "marks": 1,
+  "answer": "D",
+  "source": "pixels",
+  "ocr_text": "Solution： | Solution： |  (d) |  (d)",
+  "auto": "D",
+  "auto_type": "MCQ",
+  "ver": 3,
+  "checked": 4
+ },
+ {
+  "q": 5,
+  "type": "MCQ",
+  "marks": 1,
+  "answer": "B",
+  "source": "pixels",
+  "ocr_text": "Solution： | Solution： |  (b) |  (b)",
+  "auto": "B",
+  "auto_type": "MCQ",
+  "ver": 3,
+  "checked": 4
+ },
+ {
+  "q": 6,
+  "type": "NAT",
+  "marks": 1,
+  "answer": "4.0",
+  "source": "ocr",
+  "ocr_text": "Solution： | Solution： | 4 (4 - 4) | 4 (4 - 4)",
+  "auto": "4.0",
+  "auto_type": "NAT",
+  "ver": 3,
+  "checked": 4
+ },
+ {
+  "q": 7,
+  "type": "MSQ",
+  "marks": 1,
+  "answer": "ABD",
+  "source": "pixels",
+  "ocr_text": "YOURANSWERMAORETANSWER | YOURANSWERMAORETANSWER | STATUS-SKIPPED | STATUS-SKIPPED",
+  "auto": "ABD",
+  "auto_type": "MSQ",
+  "ver": 3,
+  "checked": 4
+ },
+ {
+  "q": 8,
+  "type": "MCQ",
+  "marks": 1,
+  "answer": "A",
+  "source": "pixels",
+  "ocr_text": "Solution： | Solution： |  (a) |  (a)",
+  "auto": "A",
+  "auto_type": "MCQ",
+  "ver": 3,
+  "checked": 4
+ },
+ {
+  "q": 9,
+  "type": "MCQ",
+  "marks": 1,
+  "answer": "D",
+  "source": "pixels",
+  "ocr_text": "Solution： | Solution： |  (d) |  (d)",
+  "auto": "D",
+  "auto_type": "MCQ",
+  "ver": 3,
+  "checked": 4
+ },
+ {
+  "q": 10,
+  "type": "NAT",
+  "marks": 1,
+  "answer": "0.155-0.165",
+  "source": "ocr",
+  "ocr_text": "Solution： | Solution： | 0.161(0.155-0.165) | 0.161(0.155-0.165)",
+  "auto": "0.155-0.165",
+  "auto_type": "NAT",
+  "ver": 3,
+  "checked": 4
+ }
+]

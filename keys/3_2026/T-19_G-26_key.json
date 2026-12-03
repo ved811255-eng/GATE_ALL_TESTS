@@ -1,0 +1,155 @@
+[
+ {
+  "q": 1,
+  "type": "MSQ",
+  "marks": 1,
+  "answer": "AC",
+  "source": "ocr",
+  "file": "T-19_G-26_Q.01.jpg",
+  "ocr_text": "(a, c) | (a, c)"
+ },
+ {
+  "q": 2,
+  "type": "MSQ",
+  "marks": 1,
+  "answer": "AD",
+  "source": "ocr",
+  "file": "T-19_G-26_Q.02.jpg",
+  "ocr_text": "(a, d) | (a, d)"
+ },
+ {
+  "q": 3,
+  "type": "MSQ",
+  "marks": 1,
+  "answer": "ABD",
+  "source": "ocr",
+  "file": "T-19_G-26_Q.03.jpg",
+  "ocr_text": "(a, b, d) | (a, b, d)"
+ },
+ {
+  "q": 4,
+  "type": "MCQ",
+  "marks": 1,
+  "answer": "B",
+  "source": "ocr",
+  "file": "T-19_G-26_Q.04.jpg",
+  "ocr_text": "(b)  | (b) "
+ },
+ {
+  "q": 5,
+  "type": "MCQ",
+  "marks": 1,
+  "answer": "C",
+  "source": "ocr",
+  "file": "T-19_G-26_Q.05.jpg",
+  "ocr_text": "(c) | (c)"
+ },
+ {
+  "q": 6,
+  "type": "MCQ",
+  "marks": 1,
+  "answer": "D",
+  "source": "ocr",
+  "file": "T-19_G-26_Q.06.jpg",
+  "ocr_text": "(d) | (d)"
+ },
+ {
+  "q": 7,
+  "type": "MCQ",
+  "marks": 1,
+  "answer": "B",
+  "source": "ocr",
+  "file": "T-19_G-26_Q.07.jpg",
+  "ocr_text": "(b)  | (b) "
+ },
+ {
+  "q": 8,
+  "type": "NAT",
+  "marks": 1,
+  "answer": "1.35-1.45",
+  "source": "ocr",
+  "file": "T-19_G-26_Q.08.jpg",
+  "ocr_text": "1.39(1.35-1.45) | 1.39(1.35-1.45)"
+ },
+ {
+  "q": 9,
+  "type": "NAT",
+  "marks": 1,
+  "answer": "978.0-982.0",
+  "source": "ocr",
+  "file": "T-19_G-26_Q.09.jpg",
+  "ocr_text": "980 (978 -982) | 980 (978 -982)"
+ },
+ {
+  "q": 10,
+  "type": "MCQ",
+  "marks": 2,
+  "answer": "B",
+  "source": "ocr",
+  "file": "T-19_G-26_Q.10.jpg",
+  "ocr_text": "(b)  | (b) "
+ },
+ {
+  "q": 11,
+  "type": "MCQ",
+  "marks": 2,
+  "answer": "B",
+  "source": "ocr",
+  "file": "T-19_G-26_Q.11.jpg",
+  "ocr_text": "(b)  | (b) "
+ },
+ {
+  "q": 12,
+  "type": "NAT",
+  "marks": 2,
+  "answer": "43.0-45.0",
+  "source": "ocr",
+  "file": "T-19_G-26_Q.12.jpg",
+  "ocr_text": "44 (43 - 45) | 44 (43 - 45)"
+ },
+ {
+  "q": 13,
+  "type": "NAT",
+  "marks": 2,
+  "answer": "598.0-602.0",
+  "source": "ocr",
+  "file": "T-19_G-26_Q.13.jpg",
+  "ocr_text": "600 (598 -602) | 600 (598 -602)"
+ },
+ {
+  "q": 14,
+  "type": "NAT",
+  "marks": 2,
+  "answer": "35.91",
+  "source": "ocr",
+  "file": "T-19_G-26_Q.14.jpg",
+  "ocr_text": "35.91 (32 -37） | 35.91 (32 -37）"
+ },
+ {
+  "q": 15,
+  "type": "NAT",
+  "marks": 2,
+  "answer": "1.1-1.5",
+  "source": "ocr",
+  "file": "T-19_G-26_Q.15.jpg",
+  "ocr_text": "1.16 (1.10 -1.50) | 1.16 (1.10 -1.50)"
+ },
+ {
+  "q": 16,
+  "type": "MCQ",
+  "marks": 2,
+  "answer": "C",
+  "source": "ocr",
+  "file": "T-19_G-26_Q.16.jpg",
+  "ocr_text": "(c) | (c)"
+ },
+ {
+  "q": 17,
+  "type": "MCQ",
+  "marks": 2,
+  "answer": "B",
+  "source": "ocr",
+  "file": "T-19_G-26_Q.17.jpg",
+  "ocr_text": "(b)  | (b) "
+ }
+]

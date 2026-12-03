@@ -1,0 +1,2 @@
+# GATE_ALL_TESTS
+

@@ -1,0 +1,122 @@
+[
+ {
+  "q": 1,
+  "type": "MCQ",
+  "marks": 1,
+  "answer": "A",
+  "source": "pixels",
+  "ocr_text": "Solution： | Solution： |  (a) |  (a)",
+  "auto": "A",
+  "auto_type": "MCQ",
+  "ver": 3,
+  "checked": 4
+ },
+ {
+  "q": 2,
+  "type": "NAT",
+  "marks": 1,
+  "answer": "0",
+  "source": "Manual",
+  "ocr_text": "Solution： | Solution：",
+  "auto": "",
+  "auto_type": "NAT",
+  "ver": 3,
+  "checked": 4
+ },
+ {
+  "q": 3,
+  "type": "MSQ",
+  "marks": 1,
+  "answer": "BCD",
+  "source": "pixels",
+  "ocr_text": "VOURANSWER-ABRETANSWER | VOURANSWER-ABRETANSWER | STATUS-SKIPPED | STATUS-SKIPPED",
+  "auto": "BCD",
+  "auto_type": "MSQ",
+  "ver": 3,
+  "checked": 4
+ },
+ {
+  "q": 4,
+  "type": "MCQ",
+  "marks": 1,
+  "answer": "C",
+  "source": "pixels",
+  "ocr_text": "Solution： | Solution： |  (c) |  (c)",
+  "auto": "C",
+  "auto_type": "MCQ",
+  "ver": 3,
+  "checked": 4
+ },
+ {
+  "q": 5,
+  "type": "MCQ",
+  "marks": 1,
+  "answer": "B",
+  "source": "pixels",
+  "ocr_text": "Solution： | Solution： |  (b) |  (b)",
+  "auto": "B",
+  "auto_type": "MCQ",
+  "ver": 3,
+  "checked": 4
+ },
+ {
+  "q": 6,
+  "type": "NAT",
+  "marks": 1,
+  "answer": "797.0-799.0",
+  "source": "ocr",
+  "ocr_text": "row",
+  "auto": "797.0-799.0",
+  "auto_type": "NAT",
+  "ver": 3,
+  "checked": 4
+ },
+ {
+  "q": 7,
+  "type": "MCQ",
+  "marks": 1,
+  "answer": "B",
+  "source": "pixels",
+  "ocr_text": "Solution： | Solution： |  (b) |  (b)",
+  "auto": "B",
+  "auto_type": "MCQ",
+  "ver": 3,
+  "checked": 4
+ },
+ {
+  "q": 8,
+  "type": "NAT",
+  "marks": 1,
+  "answer": "11120.0-111125.0",
+  "source": "ocr",
+  "ocr_text": "Solution： | Solution： | 11122（11120-111125) | 11122（11120-111125)",
+  "auto": "11120.0-111125.0",
+  "auto_type": "NAT",
+  "ver": 3,
+  "checked": 4
+ },
+ {
+  "q": 9,
+  "type": "MSQ",
+  "marks": 1,
+  "answer": "ABC",
+  "source": "pixels",
+  "ocr_text": "YOURANSWERAORETANSWER | YOURANSWERAORETANSWER | STATUS-SKIPPED | STATUS-SKIPPED",
+  "auto": "ABC",
+  "auto_type": "MSQ",
+  "ver": 3,
+  "checked": 4
+ },
+ {
+  "q": 10,
+  "type": "NAT",
+  "marks": 1,
+  "answer": "113.0-115.0",
+  "source": "ocr",
+  "ocr_text": "row",
+  "auto": "113.0-115.0",
+  "auto_type": "NAT",
+  "ver": 3,
+  "checked": 4
+ }
+]

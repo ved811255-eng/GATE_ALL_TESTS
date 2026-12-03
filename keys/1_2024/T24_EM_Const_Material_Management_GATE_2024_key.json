@@ -1,0 +1,79 @@
+[
+ {
+  "q": 1,
+  "type": "MSQ",
+  "marks": 1,
+  "answer": "BC",
+  "source": "pixels",
+  "ocr_text": "YOURANSWER-MAERETANSWER | YOURANSWERNAERETANSWER | STATUS-SKIPPED | STATUS-SKIPPED",
+  "auto": "BC",
+  "auto_type": "MSQ",
+  "ver": 4
+ },
+ {
+  "q": 2,
+  "type": "NAT",
+  "marks": 1,
+  "answer": "0.413-0.415",
+  "source": "ocr",
+  "ocr_text": "Solution | Solution | 0.414 (0.413-0.415) | 0.414(0.413-0.415)",
+  "auto": "0.413-0.415",
+  "auto_type": "NAT",
+  "ver": 4
+ },
+ {
+  "q": 3,
+  "type": "NAT",
+  "marks": 1,
+  "answer": "59.0",
+  "source": "ocr",
+  "ocr_text": "row",
+  "auto": "59.0",
+  "auto_type": "NAT",
+  "ver": 4
+ },
+ {
+  "q": 4,
+  "type": "NAT",
+  "marks": 1,
+  "answer": "7.75-7.8",
+  "source": "ocr",
+  "ocr_text": "row",
+  "auto": "7.75-7.8",
+  "auto_type": "NAT",
+  "ver": 4
+ },
+ {
+  "q": 5,
+  "type": "NAT",
+  "marks": 1,
+  "answer": "20.0",
+  "source": "ocr",
+  "ocr_text": "row",
+  "auto": "20.0",
+  "auto_type": "NAT",
+  "ver": 4
+ },
+ {
+  "q": 6,
+  "type": "NAT",
+  "marks": 1,
+  "answer": "287.5-288.0",
+  "source": "ocr",
+  "ocr_text": "row",
+  "auto": "287.5-288.0",
+  "auto_type": "NAT",
+  "ver": 4
+ },
+ {
+  "q": 7,
+  "type": "NAT",
+  "marks": 1,
+  "answer": "9.0",
+  "source": "ocr",
+  "ocr_text": "row",
+  "auto": "9.0",
+  "auto_type": "NAT",
+  "ver": 4
+ }
+]
